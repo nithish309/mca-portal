@@ -1,0 +1,147 @@
+.forget-wrapper {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  background-color: #f0f2f5; 
+  
+}
+
+.forget-container {
+  width: 100%;
+  max-width: 450px;
+  padding: 30px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'century gothic', Times, serif;
+  display: flex;
+  flex-direction: column; 
+  transition: 0.3s ease-in-out;
+}
+
+.forget-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.forget-container form {
+  display: flex;
+  gap: 15px;
+  flex-direction: column;
+}
+
+.forget-container input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  transition: 0.2s;
+  margin-top: 20px;
+}
+
+.forget-container input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+.forget-container button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background-color: #007bff;
+  color: #fff;
+  font-weight: 300;
+  cursor: pointer;
+  transition: 0.3s;
+  
+}
+
+.forget-container button:disabled {
+  background-color: #a0c4ff;
+  cursor: not-allowed;
+}
+
+.forget-container button:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+.forget-container p {
+  text-align: center;
+  font-weight: 500;
+  margin-top: 20px;
+  word-wrap: break-word;
+}
+
+@media (max-width: 480px) {
+  .forget-container {
+    padding: 20px;
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'century gothic', Times, serif;
+  transition: 0.3s ease-in-out;
+  width: 90%;
+  margin: 20px;
+}
+
+.forget-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.forget-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.forget-container input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.forget-container input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+.forget-container button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background-color: #007bff;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.forget-container button:disabled {
+  background-color: #a0c4ff;
+  cursor: not-allowed;
+}
+
+.forget-container button:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+.forget-container p {
+  text-align: center;
+  font-weight: 500;
+  margin-top: 20px;
+  word-wrap: break-word;
+}
+
+}

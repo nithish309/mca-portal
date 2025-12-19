@@ -1,0 +1,45 @@
+@media (max-width: 670px) { 
+ 
+  .sign-form-section{
+    width:80vw;
+  }
+}
+.sign-container{
+  font-family: 'century gothic', Times, serif;
+}
+.sign-link{
+    color:white;
+}
+.sign-link{
+    display:inline-block;
+}
+.sign-link:hover{
+    transform: scale(1.25);
+    color:chartreuse;
+    text-decoration:underline;
+}
+form button:hover{
+    transform: scale(1.10);
+    
+    cursor: pointer;
+    
+   
+}
+.bg-login {
+  background-image: url('/mca-dept.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* .bg-login::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.1);
+} */
